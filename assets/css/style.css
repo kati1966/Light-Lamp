@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141212;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* .light والد اصلی — مرکز صفحه */
+.light {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* سیم از بالای صفحه تا لامپ */
+.wire {
+    position: absolute;
+    background: #dad5d5;
+    width: 4px;
+    height: 60vh;
+    bottom: 50%;
+    z-index: 1;
+    left: calc(50%  - 2px);
+}
+
+/* لامپ در مرکز */
+.lamp {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    background: transparent;
+    z-index: 2;
+}
+
+.lamp i {
+    font-size: 4rem;
+    color: #818080;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%) rotate(180deg);
+}
+
+/* دکمه خاموش/روشن */
+.switch {
+    position: absolute;
+    top: 60px;
+    right: 100px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 15px -5px;
+    cursor: pointer;
+    z-index: 3;
+}
+
+.switch i {
+    font-size: 1.5rem;
+}
+
+/* حالت روشن */
+body.on{
+    background: radial-gradient(#777 , #111);
+}
+
+
+.on 
+.lamp i {
+    color: #f8d300;
+}
+
+.on .switch {
+    background: #4caf50;
+}
